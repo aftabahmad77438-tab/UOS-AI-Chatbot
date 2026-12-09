@@ -1,0 +1,118 @@
+--- MY-QA.TXT - 30 MANUAL Q&A - UNIVERSITY OF SWAT CHATBOT ---
+Use these Q&A for direct answers. If user asks similar question, use this answer.
+
+Q1: What is University of Swat?
+A: University of Swat is a public sector university established in 2010, chartered by Government of Khyber Pakhtunkhwa, recognized by HEC Pakistan. Main Campus is at Odigram, Charbagh Road, Swat. It has Main Campus, Women Campus Kanju, and Shangla Campus. It offers BS, MS, MPhil and PhD programs.
+
+Q2: How to apply for admission in University of Swat?
+A: Go to www.uswat.edu.pk, click Apply Online, click NEW REGISTRATION, enter details with username and password. An email will be sent to you with ID and PASSWORD. Then go to ONLINE ADMISSIONS, select campus, enter REGISTRATION NO and PASSWORD emailed to you, fill form, upload documents max 1.5 MB each, pay Rs 900 for first program and Rs 200 for each additional program, and submit.
+
+Q3: What is eligibility for BS admission?
+A: Minimum eligibility for all undergraduate programs is at least 45% marks or 2nd Division or CGPA equivalent to 50% marks in FA / FSc or equivalent. For BS Computer Science, Software Engineering and IT, FSc Pre-Engineering or ICS with Mathematics is required. For LLB, LAT test is required.
+
+Q4: What documents are required for admission?
+A: 1. Matric DMC and Certificate, 2. FA / FSc DMC and Certificate, 3. CNIC / B-Form, 4. Domicile Certificate, 5. 4 Passport Size Photographs, 6. Character Certificate. Scan documents max 1.5 MB each for online form.
+
+Q5: How to check merit list?
+A: No separate call letter will be issued. Merit lists are displayed on Notice Board of concerned Department and on University Website and CMS Portal. To check merit list, go to cms1.uswat.edu.pk, login with your User ID and Password emailed to you after registration, then click Merit List inside portal. There is no public merit list page without login.
+
+Q6: What is fee for BS Computer Science?
+A: BS Computer Science First Semester fee is Rs 35,295. Second semester onwards is Rs 22,815 per semester. Same fee for BS Software Engineering and BS Information Technology.
+
+Q7: What is fee for BS English / Social Sciences?
+A: BS English, BS Urdu, BS Pashto, BS Islamic Studies, BS Economics, BS Political Science, BS Sociology, BS Psychology, BBA, BS Tourism and Hospitality, BS Education - First Semester Rs 31,465. Second semester onwards Rs 18,985 per semester.
+
+Q8: What is fee for BS Sciences like Zoology, Botany, Chemistry, Physics?
+A: BS Zoology, Botany, Chemistry, Physics, Mathematics, Statistics, Environmental Sciences, Geology, Biotechnology - First Semester Rs 40,945. Second semester onwards Rs 27,255 per semester.
+
+Q9: What is fee for Pharm-D and DPT?
+A: Pharm-D (5 Year) and DPT (5 Year) - First Semester Rs 142,255. Second semester onwards Rs 129,775 per semester.
+
+Q10: What is fee for LLB?
+A: LLB (5 Year) - First Semester Rs 35,295. Second semester onwards Rs 22,815 per semester.
+
+Q11: How to pay fee?
+A: Fee for each semester shall be deposited separately through bank challan / online payment. Student must submit Fee Slip after depositing fee to concerned department and Finance Office on or before due date. Fee increases up to 10% per annum for each discipline.
+
+Q12: Is fee refundable if I cancel admission?
+A: Yes, fee refund is as per HEC / Supreme Court refund policy. If admission is cancelled within given time, fee is refundable as per policy. After deadline, fee is not refundable. Apply for refund through concerned department and Finance Office with original fee slip.
+
+Q13: What is Student Welfare Fund?
+A: Student Welfare Fund is a fund to provide financial assistance to needy and deserving students of University of Swat so that no talented student leaves study due to lack of money. It covers tuition fee, hostel charges, and other genuine educational expenses. It was earlier called SAFE, renamed as Student Welfare Fund in 51st Syndicate meeting June 10, 2023.
+
+Q14: Who can apply for Student Welfare Fund?
+A: Any regular BS, MS, MPhil, PhD student who is needy and deserving, with good academic record and good conduct, whose father / guardian income is low, or father is deceased, or family has many dependents studying. Preference to orphans, low-income families, students with disability, and high CGPA with financial problem. If student already has full scholarship for same expense, he must declare it.
+
+Q15: How to apply for Student Welfare Fund?
+A: Fill Students Welfare Fund Financial Assistance Form (SWF) Part-I, II, III, IV. Part-I: personal, family income, scholarship details, amount requested, reason. Part-II: academic record. Part-III: Verification by Head of Department. Part-IV: Committee decision. Attach CNIC of student and Father/Guardian, Fee Slip, Transcript, Income / Salary Slip, Death Certificate if father deceased. Submit to Financial Aid Office. Email: fao@uswat.edu.pk. Grant is normally adjusted in fee, not given as cash.
+
+Q16: What other scholarships are available?
+A: 1. Merit Scholarship, 2. HEC Need Based Scholarship, 3. Student Welfare Fund, 4. Pakistan Baitul Maal Stipend, 5. Provincial Zakat Administration Scholarship, 6. Prime Minister Laptop Scheme, 7. Female Fee Waiver / Fee Reimbursement. Apply through Financial Aid Office, Campus D, University of Swat.
+
+Q17: How to apply for hostel?
+A: Hostel admission is through Hostel Admission Application Portal. Go to Hostel Portal, enter CNIC, Date of Birth, and fill form. Hostel allotment is on merit and availability of seats. Residence in hostels is a privilege, not a right.
+
+Q18: What is hostel contact and timing?
+A: Hostel Office Phone: 0946-920809. Office Hours: 8:30 AM to 4:30 PM, Monday to Friday. Visiting Days: Saturday Winter 09 AM to 5 PM, Summer 08 AM to 07 PM. Sunday Winter 02 PM to 05 PM, Summer 12 PM to 07 PM.
+
+Q19: What are hostel rules?
+A: Only visitors mentioned in hostel admission form can visit student. Students must follow hostel timings and discipline rules, pay hostel dues on time, and abide by all decisions of University authorities in hostel administration and discipline.
+
+Q20: What is minimum attendance to appear in exam?
+A: Minimum attendance required is 75% of total lectures / practicals in each course. If attendance is less than 75%, student shall NOT be allowed to sit in Final Term Examination of that course. He will be awarded F grade and must repeat course. Leave does not count as attendance.
+
+Q21: What is passing marks and CGPA for degree?
+A: Minimum passing marks in a course is 45% (Grade D). Minimum CGPA required for award of BS Degree is 2.0 (Grade C). BS Degree requires 120 to 140 credit hours.
+
+Q22: What is grading system?
+A: Grades on 4.0 scale: A 85%+ = 4.0, A- 80-84% = 3.7, B+ 75-79% = 3.3, B 70-74% = 3.0, B- 65-69% = 2.7, C+ 60-64% = 2.3, C 55-59% = 2.0, C- 50-54% = 1.7, D 45-49% = 1.0, F Below 45% = 0.0 Fail. SGPA is GPA of one semester, CGPA is GPA of all semesters.
+
+Q23: What is probation and drop rule?
+A: If SGPA / CGPA falls below 2.0 in a semester, student will be placed on Probation for next semester. If student remains on Probation for 2 consecutive semesters (CGPA below 2.0), he may be dropped from program, or allowed to repeat courses to improve CGPA. Student on Probation cannot take more than 15 credit hours.
+
+Q24: Can I repeat a course or improve grade?
+A: Yes. If you get F grade, you must repeat course in next regular semester or Summer Semester. If you got C, C-, D grade, you may repeat once to improve grade with permission of Head. Only one chance for improvement per course. Higher grade will be counted in CGPA. Fee for repeat course will be charged.
+
+Q25: What is exam breakup / marks distribution?
+A: Midterm Examination 30% to 35%, Sessional Work (Quizzes, Assignments, Presentations, Class Participation) 20% to 25%, Final Term Examination 40% to 50%, Total 100%. Exact breakup is given in Course Outline by teacher at start of semester.
+
+Q26: What is retotaling? Can I recheck paper?
+A: Student has right to retotaling within 15 days after declaration of result, on payment of prescribed fee. There is NO re-evaluation of answer books. Only recounting of marks and checking of unmarked questions.
+
+Q27: Can I freeze semester?
+A: Yes. Student may freeze semester on medical / genuine grounds, with permission of Vice Chancellor, on recommendation of Head and Dean. Maximum freezing is 2 semesters in whole degree. Freezing must be applied before start of semester or within first 2 weeks. Fee paid for frozen semester may be adjusted in next semester.
+
+Q28: Can I join BS 5th Semester after AD / BA / BSc?
+A: Yes. Lateral entry into BS 5th Semester for AD Program is advertised in Fall Semester, and on basis of B.A. / B.Sc. in Spring Semester as bridging semester. Applicant must have minimum 45% marks or 2 CGPA at foundation degree. Relevancy of courses is mandatory, determined by Departmental Admission Committee. You may have to pass Bridging Semester for deficiency courses.
+
+Q29: Can I exit after 2 years with Associate Degree?
+A: Yes. Candidate may get Associate Degree after successful completion of two years (4 Semesters) of BS Program, securing at least D grade in all courses and overall C grade, with at least 60 credit hours and minimum CGPA 2.0.
+
+Q30: What are library rules?
+A: All regular students can get library membership by showing University Card and filling membership form. Library card is not transferable. Borrow books for limited days, return on or before due date, late fine per day. Lost / damaged book: pay cost plus fine or replace. Reference books, journals, newspapers, thesis are NOT issued, read inside only. Keep silence, mobile on silent, no eating, drinking, smoking. Misbehaviour, tearing pages, stealing books is misconduct - fine, suspension, disciplinary action.
+
+Q31: What are student societies?
+A: University has Student Societies: Literary, Cultural, Sports, Science, Social Welfare, Islamic / Seerat, Media / Photography / Arts, Environmental. To join, fill membership form through Society President / In-charge / Directorate of Student Affairs. Societies organize events, seminars, competitions, study tours with permission. No political activity allowed.
+
+Q32: What is transport facility?
+A: Student applies to Administrative Officer for Bus facility with Name, Department, Semester, Roll No, Route / Stop, Contact No. Important: Transport facility once obtained cannot be cancelled and no claim for refund will be entertained after entering on CMS. Student must follow bus timings and show University Card in bus.
+
+Q33: What is contact of University of Swat?
+A: Website: www.uswat.edu.pk, CMS Portal: cms1.uswat.edu.pk, Main Campus: Odigram, Charbagh Road, Swat, Phone: 0946-881037, Hostel Office: 0946-920809, Email: info@uswat.edu.pk, Admissions Email: admissions@uswat.edu.pk
+
+Q: Who is the current Vice Chancellor of the University of Swat?
+A: The current Vice Chancellor of the University of Swat is Prof. Dr. Husnul Amin.
+
+Q: Who was the previous Vice Chancellor of the University of Swat?
+A: The previous Vice Chancellor was Prof. Dr. Muhammad Qasim, who followed Prof. Dr. Hassan Sher.
+
+Q: Who was Prof. Dr. Hassan Sher at the University of Swat?
+A: Prof. Dr. Hassan Sher is a former Vice Chancellor of the University of Swat. He was Pro-Vice Chancellor before, led the university in an acting role from December 2021, and was appointed Vice Chancellor in 2022.
+
+Q: Who was the first Vice Chancellor of the University of Swat?
+A: Dr. Muhammad Farooq Khan (Shaheed) was the first Vice Chancellor, appointed in August 2010.
+
+Q: what is the last date for admission?
+A: The admissions in university of swat is being closed for more info visit https://uswat.edu.pk/
+
+--- END OF MY-QA.TXT ---

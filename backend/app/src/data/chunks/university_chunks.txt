@@ -1,0 +1,71 @@
+--- CHUNK 1 | INSTRUCTIONS - HOW TO APPLY ONLINE | chars=556 ---
+For online apply visit www.uswat.edu.pk, Enter apply online on main page at top and click NEW REGISTRATION. Enter details with username password, email will be sent with ID and PASSWORD. Go to ONLINE ADMISSIONS select campus enter REGISTRATION NO and PASSWORD. Scan documents Max size 1.5Mb each. Admission processing fee Rs 900 first program, Rs 200 each additional program. Read admission policy in prospectus website before choice, it might not be changed later. No separate call letter will be issued, information displayed on notice board and website.
+
+--- CHUNK 2 | FEE - PAYMENT RULES | chars=308 ---
+Fee for each semester deposited separately. Student must submit Fee Slip after depositing fee to concerned department and Finance office on or before due date. Increase in existing fee upto 10 percent per annum. Student should register courses on prescribed proforma issued by Head at start of each semester.
+
+--- CHUNK 3 | FEE - REFUND POLICY | chars=233 ---
+Fee refund as per HEC Supreme Court refund policy. If admission cancelled within given time, fee refundable as per policy. After deadline, not refundable. Apply for refund through department and Finance Office with original fee slip.
+
+--- CHUNK 4 | REVISED FEE - AFFILIATED COLLEGES 2024 | chars=509 ---
+Revised Schedule of fee Approved by syndicate No UoS Meetings 57-SYND 2024-15. BS 4 Year and AD 2 Year for Affiliated Colleges: Registration Fee 2500. Full Semester Repeat Semester 2800 Normal, 4700 Double, 6500 Triple. Single Paper 1400 Normal 1900 Double 2300 Triple. Two Papers 1800 Normal 2700 Double 3500 Triple. Practical Fee 600 per Practical. Thesis Project Internship 5000 per Student. After expiry of last date in Triple Fee, form will not be accepted. ONLY for Affiliated Colleges, not Main Campus.
+
+--- CHUNK 5 | OLD FEE 2020 - AFFILIATED COLLEGES | chars=342 ---
+Approved Notification UoS Meetings 34-SYND 2020-18 dated Aug 20 2020. Result processing Fee per Student for affiliated colleges Fresh Repeat semester 850. Result processing Fee Repeat Makeup Improvement Special Chance Incomplete per Course for affiliated colleges 350. For allied departments of main campuses and sub-campuses 1000 per Course.
+
+--- CHUNK 6 | TRANSPORT | chars=335 ---
+Student applies to Administrative Officer for Bus facility with Name Department Semester Roll No Route Stop Contact No. Important: Transport facility once obtained cannot be cancelled and no claim for refund will be entertained after entering on CMS. Transport on available routes seats. Follow bus timings show University Card in bus.
+
+--- CHUNK 7 | WELFARE FUND - WHAT IS IT | chars=370 ---
+Student Welfare Fund provides financial assistance to needy deserving students of University of Swat so no talented student leaves study due to lack of money. Covers tuition fee, hostel charges, other genuine expenses. Earlier called SAFE, renamed Student Welfare Fund in 51st Syndicate meeting June 10 2023, Notification UoS Meetings 51-SYND 2023-22 dated July 05 2023.
+
+--- CHUNK 8 | WELFARE FUND - WHO CAN APPLY | chars=268 ---
+Any regular BS MS MPhil PhD student who is needy, good conduct, low father income, father deceased, many dependents. Preference to orphans, low-income, disability, high CGPA with financial problem. If already getting full scholarship for same expense, must declare it.
+
+--- CHUNK 9 | WELFARE FUND - HOW TO APPLY | chars=430 ---
+Fill SWF Financial Assistance Form Part-I personal family income scholarship amount requested reason, Part-II academic record, Part-III verification by Head of Department, Part-IV committee decision. Attach CNIC student Father Guardian, Fee Slip, Transcript, Income Salary Slip, Death Certificate if father deceased. Submit to Financial Aid Office, Email fao@uswat.edu.pk. Grant normally adjusted in fee, not cash. Decision final.
+
+--- CHUNK 10 | LIBRARY - MEMBERSHIP CARD | chars=186 ---
+Library membership for all regular students faculty staff. Show University Card and fill membership form. Library card not transferable. Report lost card immediately, duplicate with fee.
+
+--- CHUNK 11 | LIBRARY - BORROWING RULES | chars=356 ---
+Borrow books for limited days, return on or before due date, late fine per day. Lost damaged book pay cost plus fine or replace. Reference books journals newspapers thesis NOT issued, read inside only. Keep silence, mobile silent, no eating drinking smoking. Show books bag at exit. Tearing pages stealing is misconduct fine suspension disciplinary action.
+
+--- CHUNK 12 | SOCIETIES | chars=376 ---
+Student Societies: Literary Debates Mushaira, Cultural Cultural Day Drama Music, Sports Cricket Football Volleyball, Science Exhibition, Social Welfare Blood Donation Cleanliness, Islamic Qirat Naat Seerat, Media Photography Arts, Environmental Tree Plantation. Join by membership form through President In-charge Directorate of Student Affairs. No political activity allowed.
+
+--- CHUNK 13 | SEMESTER - DURATION CREDIT HOURS | chars=310 ---
+BS Degree 4 years, 8 semesters. Maximum duration 6 years 12 semesters. Each semester 16-18 weeks, 16 weeks teaching. BS requires 120 to 140 credit hours. 1 credit hour = 1 contact hour theory per week for 16 weeks, or 3 hours practical per week. Normal load 15-18 CH, maximum 21 CH if CGPA 3.0+, minimum 12 CH.
+
+--- CHUNK 14 | SEMESTER - ADMISSION ELIGIBILITY | chars=328 ---
+Eligibility: Minimum 45 percent marks or 2nd Division or CGPA equivalent to 50 percent marks in FA FSc or equivalent. For BSCS BSSE BSIT: FSc Pre-Engineering or ICS with Mathematics required. Admission on merit. Merit list on Notice Board Website CMS Portal. No separate call letter. Pay fee within due date else seat cancelled.
+
+--- CHUNK 15 | SEMESTER - ATTENDANCE | chars=304 ---
+Minimum attendance 75 percent of total lectures practicals in each course to appear in Final Term. If less than 75 percent, NOT allowed in Final Exam, awarded F, must repeat course. Leave does not count as attendance. Medical certificate from Government Hospital University Medical Officer within 3 days.
+
+--- CHUNK 16 | SEMESTER - ASSESSMENT BREAKUP | chars=268 ---
+Midterm 30-35 percent, Sessional Work Quizzes Assignments Presentations Participation 20-25 percent, Final Term 40-50 percent, Total 100 percent. Exact breakup in Course Outline by teacher. Midterm after 8th week. Final Term at end of semester 2-3 hours full syllabus.
+
+--- CHUNK 17 | SEMESTER - GRADING | chars=332 ---
+Grading 4.0 scale: A 85 percent+ 4.0, A- 80-84 percent 3.7, B+ 75-79 percent 3.3, B 70-74 percent 3.0, B- 65-69 percent 2.7, C+ 60-64 percent 2.3, C 55-59 percent 2.0, C- 50-54 percent 1.7, D 45-49 percent 1.0, F Below 45 percent 0.0 Fail. SGPA = Sum Grade Point x CH / Total CH in semester. CGPA = Sum for all semesters / Total CH.
+
+--- CHUNK 18 | SEMESTER - PASSING PROBATION DROP | chars=272 ---
+Minimum passing marks 45 percent Grade D. Minimum CGPA for degree 2.0. If SGPA CGPA below 2.0, placed on Probation for next semester. If remains on Probation 2 consecutive semesters, may be dropped or allowed to repeat to improve. On Probation cannot take more than 15 CH.
+
+--- CHUNK 19 | SEMESTER - REPEAT IMPROVEMENT | chars=285 ---
+If F grade, must repeat course in next regular or Summer Semester. If C C- D grade, may repeat once to improve with permission of Head. Only one chance per course. Higher grade counted in CGPA. Fee for repeat charged. Incomplete I must complete within next semester else converts to F.
+
+--- CHUNK 20 | SEMESTER - RETOTALING RESULT | chars=322 ---
+Result notified provisionally within 45 days of Final Exam. Retotaling within 15 days after result on payment of fee. NO re-evaluation, only recounting of marks and checking unmarked questions. DMC issued after each semester. Final Transcript after degree. Degree awarded on completion with CGPA 2.0 and clearance of dues.
+
+--- CHUNK 21 | SEMESTER - FREEZING MIGRATION | chars=381 ---
+Freezing: On medical genuine grounds with permission of Vice Chancellor on recommendation of Head Dean. Maximum 2 semesters in whole degree. Apply before start or within first 2 weeks. Fee may be adjusted. Migration: With permission of Vice Chancellor on recommendation of Head Dean, subject to seat relevancy. Must complete at least 50 percent CH at University of Swat for degree.
+
+--- CHUNK 22 | SEMESTER - LATERAL ENTRY EXIT | chars=301 ---
+Lateral Entry BS 5th Semester: AD in Fall, BA BSc in Spring as bridging semester. Minimum 45 percent or 2 CGPA at foundation degree. Relevancy mandatory. Bridging Semester for deficiency. Exit with Associate Degree: After 4 semesters BS, at least D in all courses, overall C, at least 60 CH, CGPA 2.0.
+
+--- CHUNK 23 | SEMESTER - UFM DISCIPLINE | chars=373 ---
+UFM includes cheating copying mobile phone notes impersonation helping others misbehaving tearing answer book. Punishments: Warning, Cancellation of Paper, Cancellation of Full Semester Result, Fine, Rustication 1 semester, Expulsion. Appeal within 15 days with fee to Appellate Committee through Vice Chancellor. No political activity, no smoking drugs harassment ragging.
+
+--- CHUNK 24 | UG POLICY - ADOPTION | chars=354 ---
+University of Swat adopted HEC Undergraduate Education Policy Version 1.1 with effect from date of Syndicate. Syndicate 53rd meeting Dec 17 2023 Item 04 Sub-Item 02 approved Academic Council 09th meeting Sep 07 2023 recommendation. Notification UoS Meetings 53-SYND 2024-34 dated Jan 10 2024. From Fall 2023 onwards, BS programs follow HEC UG Policy 1.1.
