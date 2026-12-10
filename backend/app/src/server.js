@@ -10,4 +10,8 @@ app.use(express.json());
 app.use("/api", chatRoutes);
 app.get("/", (req, res) => res.send("Backend is running..."));
 
-app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+}
+
+export default app;
