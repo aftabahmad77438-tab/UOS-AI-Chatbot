@@ -5,7 +5,7 @@ import me from "./assets/me.jpg"; // your photo
 
 const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
 const API_URL = `${API_BASE.replace(/\/$/, "")}/api/chat`;
-const SUGGESTIONS = ["Weather in islamabad", "5 * 12?", ];
+const SUGGESTIONS = ["Weather in islamabad", "5 * 12?", "Hi"];
 
 // ===== Your contact details: edit these =====
 const CONTACTS = {
