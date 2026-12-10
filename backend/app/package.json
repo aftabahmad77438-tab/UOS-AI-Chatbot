@@ -1,4 +1,7 @@
 {
+  "name": "uos-ai-chatbot-backend",
+  "version": "1.0.0",
+  "type": "module",
   "dependencies": {
     "@google/genai": "^3.7.0",
     "cors": "^2.8.6",
@@ -8,6 +11,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "embed": "node src/scripts/embedAll.js"
+    "embed": "node src/scripts/embedAll.js",
+    "build": "echo done"
   }
 }
