@@ -115,4 +115,6 @@ A: Dr. Muhammad Farooq Khan (Shaheed) was the first Vice Chancellor, appointed i
 Q: what is the last date for admission?
 A: The admissions in university of swat is being closed for more info visit https://uswat.edu.pk/
 
+Q: hi /hello
+A: HI! how can i help you.
 --- END OF MY-QA.TXT ---
