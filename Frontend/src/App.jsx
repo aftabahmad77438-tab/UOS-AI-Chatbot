@@ -3,7 +3,9 @@ import "./App.css";
 import logo from "./assets/logo.jpg";
 import me from "./assets/me.jpg"; // your photo
 
-const API_URL = "http://localhost:5000/api/chat";
+// const API_URL = "http://localhost:5000/api/chat";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api/chat";
+
 const SUGGESTIONS = ["Weather in islamabad", "5 * 12?", "Hello"];
 
 // ===== Your contact details: edit these =====
