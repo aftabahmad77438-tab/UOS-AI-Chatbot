@@ -10,7 +10,7 @@ const SUGGESTIONS = ["Weather in islamabad", "5 * 12?", "Hi"];
 // ===== Your contact details: edit these =====
 const CONTACTS = {
   name: "Aftab Ahmad",
-  role: "Full-Stack Developer & AI Agent developer",
+  role: "Full-Stack Developer & AI Chatbot developer",
   linkedin: "https://www.linkedin.com/in/aftab-ahmad-9a4aa1412?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
   github: "https://github.com/aftabahmad77438-tab",
   email: "aftabahmad77438@gmail.com",
